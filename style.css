@@ -6,10 +6,50 @@ body {
   text-align: center;
 }
 
+.pagina-inicio {
+  background-image: url(/img/fondo-inicio.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.texto-inicio{
+  padding: 20px;
+}
+
 .form {
+  padding: 10em;
+}
+
+.div-form-hijo {
+  margin-bottom: 50px;
+}
+
+input {
   display: block;
-  padding: 20em;
   width: 100%;
+  text-align: center;
+}
+
+.button-ingresar {
+  background-color: white;
+  color: black !important;
+  border: none;
+  padding: 0.8em 1.5em;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+  /* suave transición */
+}
+
+.button-ingresar:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.ingresar :hover {
+  transform: scale(1.05);
 }
 
 .navbar {
