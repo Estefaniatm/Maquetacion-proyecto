@@ -6,6 +6,12 @@ body {
   text-align: center;
 }
 
+.form {
+  display: block;
+  padding: 20em;
+  width: 100%;
+}
+
 .navbar {
   background-color: #111;
   padding: 1em;
