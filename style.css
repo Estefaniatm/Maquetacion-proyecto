@@ -200,3 +200,17 @@ input {
   font-size: 0.9em;
   color: white;
 }
+
+#carrito-icono {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    background: white; /* opcional para que no se pierda con el fondo */
+    padding: 5px;
+    border-radius: 5px;
+    z-index: 9999; /* Esto lo pone encima de cualquier cosa */
+}
+
+
