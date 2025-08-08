@@ -201,6 +201,8 @@ input {
   color: white;
 }
 
+
+/* carrito de compras*/
 #carrito-icono {
     position: fixed;
     top: 80px;
@@ -210,7 +212,7 @@ input {
     background: white; /* opcional para que no se pierda con el fondo */
     padding: 5px;
     border-radius: 5px;
-    z-index: 9999; /* Esto lo pone encima de cualquier cosa */
+    z-index: 9999; 
 }
 
 
