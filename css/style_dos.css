@@ -158,3 +158,19 @@ footer a {
 footer a:hover {
   opacity: 0.7;
 }
+
+.btn-hyperlink {
+  margin: 8px;
+  border-radius: var(--bs-border-radius-pill) !important;
+  padding: 10px 20px;
+  transition: all 0.3s ease-in-out;
+  font-size: 1.1rem;
+}
+
+.bg-body-tertiary{
+  background: linear-gradient(90deg, #4c6ef5, #6a82fb);
+}
+
+.min-vh-100-footer{
+  min-height: calc(100dvh - 228.9px);
+}
