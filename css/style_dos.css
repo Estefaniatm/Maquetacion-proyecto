@@ -174,3 +174,8 @@ footer a:hover {
 .min-vh-100-footer{
   min-height: calc(100dvh - 228.9px);
 }
+
+a.no-estilo {
+    text-decoration: none !important;
+    color: inherit !important;
+  }
